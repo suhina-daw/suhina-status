@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="480" viewBox="0 0 680 480" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Suhina by area: 120 of 368 features done">
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="480" viewBox="0 0 680 480" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Suhina by area: 121 of 368 features done">
 <rect width="680" height="480" fill="#ffffff"/>
-<text x="678.0" y="20.0" font-size="12" font-weight="600" text-anchor="end" fill="#2C2C2A">33% · 120 of 368 done</text>
+<text x="678.0" y="20.0" font-size="12" font-weight="600" text-anchor="end" fill="#2C2C2A">33% · 121 of 368 done</text>
 <rect x="2.0" y="11" width="10" height="10" rx="2" fill="#1D9E75"/>
 <text x="17.0" y="20.0" font-size="12" fill="#5F5E5A">Done</text>
 <rect x="64.0" y="11" width="10" height="10" rx="2" fill="#EF9F27"/>
@@ -254,17 +254,17 @@
 <text x="602.7" y="342.1" font-size="28" font-weight="600" fill="#2C2C2A">45%</text>
 <text x="602.7" y="357.1" font-size="11" fill="#5F5E5A">5 of 11 done</text>
 </g>
-<g><title>Plug-ins: 4 done, 0 in progress, 4 planned, 13 open bugs</title>
+<g><title>Plug-ins: 5 done, 0 in progress, 3 planned, 13 open bugs</title>
 <clipPath id="b18"><rect x="507.9" y="412.7" width="170.6" height="65.8" rx="6"/></clipPath>
 <g clip-path="url(#b18)">
 <rect x="507.9" y="412.7" width="170.6" height="65.8" fill="#F1EFE8"/>
-<rect x="507.9" y="412.7" width="85.3" height="65.8" fill="#1D9E75" fill-opacity="0.16"/>
-<rect x="507.9" y="472.5" width="85.3" height="6" fill="#1D9E75"/>
-<rect x="593.2" y="472.5" width="0.0" height="6" fill="#EF9F27"/>
+<rect x="507.9" y="412.7" width="106.6" height="65.8" fill="#1D9E75" fill-opacity="0.16"/>
+<rect x="507.9" y="472.5" width="106.6" height="6" fill="#1D9E75"/>
+<rect x="614.5" y="472.5" width="0.0" height="6" fill="#EF9F27"/>
 </g>
 <text x="515.9" y="433.7" font-size="13" font-weight="600" fill="#2C2C2A">Plug-ins</text>
 <rect x="646.2" y="452.5" width="24.3" height="16" rx="4" fill="#E24B4A"/>
 <text x="658.4" y="464.5" font-size="11" font-weight="600" text-anchor="middle" fill="#ffffff">13</text>
-<text x="670.5" y="433.7" font-size="13" font-weight="600" text-anchor="end" fill="#2C2C2A">50%</text>
+<text x="670.5" y="433.7" font-size="13" font-weight="600" text-anchor="end" fill="#2C2C2A">62%</text>
 </g>
 </svg>
