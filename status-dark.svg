@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="480" viewBox="0 0 680 480" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Suhina by area: 123 of 368 features done">
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="480" viewBox="0 0 680 480" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Suhina by area: 125 of 368 features done">
 <rect width="680" height="480" fill="#0d1117"/>
-<text x="678.0" y="20.0" font-size="12" font-weight="600" text-anchor="end" fill="#F1EFE8">33% · 123 of 368 done</text>
+<text x="678.0" y="20.0" font-size="12" font-weight="600" text-anchor="end" fill="#F1EFE8">34% · 125 of 368 done</text>
 <rect x="2.0" y="11" width="10" height="10" rx="2" fill="#1D9E75"/>
 <text x="17.0" y="20.0" font-size="12" fill="#B4B2A9">Done</text>
 <rect x="64.0" y="11" width="10" height="10" rx="2" fill="#EF9F27"/>
@@ -77,19 +77,19 @@
 <text x="163.1" y="399.0" font-size="28" font-weight="600" fill="#F1EFE8">61%</text>
 <text x="163.1" y="414.0" font-size="11" fill="#B4B2A9">14 of 23 done</text>
 </g>
-<g><title>Devices: 7 done, 2 in progress, 13 planned, 3 open bugs</title>
+<g><title>Devices: 8 done, 4 in progress, 10 planned, 3 open bugs</title>
 <clipPath id="b5"><rect x="276.4" y="35.5" width="134.1" height="112.7" rx="6"/></clipPath>
 <g clip-path="url(#b5)">
 <rect x="276.4" y="35.5" width="134.1" height="112.7" fill="#2C2C2A"/>
-<rect x="276.4" y="35.5" width="42.7" height="112.7" fill="#1D9E75" fill-opacity="0.25"/>
-<rect x="276.4" y="142.2" width="42.7" height="6" fill="#1D9E75"/>
-<rect x="319.1" y="142.2" width="12.2" height="6" fill="#EF9F27"/>
+<rect x="276.4" y="35.5" width="48.8" height="112.7" fill="#1D9E75" fill-opacity="0.25"/>
+<rect x="276.4" y="142.2" width="48.8" height="6" fill="#1D9E75"/>
+<rect x="325.2" y="142.2" width="24.4" height="6" fill="#EF9F27"/>
 </g>
 <text x="284.4" y="56.5" font-size="13" font-weight="600" fill="#F1EFE8">Devices</text>
 <rect x="380.5" y="122.2" width="22.0" height="16" rx="4" fill="#E24B4A"/>
 <text x="391.5" y="134.2" font-size="11" font-weight="600" text-anchor="middle" fill="#ffffff">3</text>
-<text x="284.4" y="89.8" font-size="28" font-weight="600" fill="#F1EFE8">32%</text>
-<text x="284.4" y="104.8" font-size="11" fill="#B4B2A9">7 of 22 done</text>
+<text x="284.4" y="89.8" font-size="28" font-weight="600" fill="#F1EFE8">36%</text>
+<text x="284.4" y="104.8" font-size="11" fill="#B4B2A9">8 of 22 done</text>
 </g>
 <g><title>Sync and control: 2 done, 8 in progress, 12 planned, 1 open bugs</title>
 <clipPath id="b6"><rect x="413.5" y="35.5" width="134.1" height="112.7" rx="6"/></clipPath>
@@ -105,13 +105,13 @@
 <text x="421.5" y="89.8" font-size="28" font-weight="600" fill="#F1EFE8">9%</text>
 <text x="421.5" y="104.8" font-size="11" fill="#B4B2A9">2 of 22 done</text>
 </g>
-<g><title>Instruments: 0 done, 6 in progress, 15 planned</title>
+<g><title>Instruments: 0 done, 7 in progress, 14 planned</title>
 <clipPath id="b7"><rect x="550.6" y="35.5" width="127.9" height="112.7" rx="6"/></clipPath>
 <g clip-path="url(#b7)">
 <rect x="550.6" y="35.5" width="127.9" height="112.7" fill="#2C2C2A"/>
 <rect x="550.6" y="35.5" width="0.0" height="112.7" fill="#1D9E75" fill-opacity="0.25"/>
 <rect x="550.6" y="142.2" width="0.0" height="6" fill="#1D9E75"/>
-<rect x="550.6" y="142.2" width="36.5" height="6" fill="#EF9F27"/>
+<rect x="550.6" y="142.2" width="42.6" height="6" fill="#EF9F27"/>
 </g>
 <text x="558.6" y="56.5" font-size="13" font-weight="600" fill="#F1EFE8">Instruments</text>
 <text x="558.6" y="89.8" font-size="28" font-weight="600" fill="#F1EFE8">0%</text>
@@ -253,17 +253,17 @@
 <text x="602.7" y="342.1" font-size="28" font-weight="600" fill="#F1EFE8">45%</text>
 <text x="602.7" y="357.1" font-size="11" fill="#B4B2A9">5 of 11 done</text>
 </g>
-<g><title>Plug-ins: 5 done, 1 in progress, 2 planned, 13 open bugs</title>
+<g><title>Plug-ins: 6 done, 1 in progress, 1 planned, 13 open bugs</title>
 <clipPath id="b18"><rect x="507.9" y="412.7" width="170.6" height="65.8" rx="6"/></clipPath>
 <g clip-path="url(#b18)">
 <rect x="507.9" y="412.7" width="170.6" height="65.8" fill="#2C2C2A"/>
-<rect x="507.9" y="412.7" width="106.6" height="65.8" fill="#1D9E75" fill-opacity="0.25"/>
-<rect x="507.9" y="472.5" width="106.6" height="6" fill="#1D9E75"/>
-<rect x="614.5" y="472.5" width="21.3" height="6" fill="#EF9F27"/>
+<rect x="507.9" y="412.7" width="127.9" height="65.8" fill="#1D9E75" fill-opacity="0.25"/>
+<rect x="507.9" y="472.5" width="127.9" height="6" fill="#1D9E75"/>
+<rect x="635.9" y="472.5" width="21.3" height="6" fill="#EF9F27"/>
 </g>
 <text x="515.9" y="433.7" font-size="13" font-weight="600" fill="#F1EFE8">Plug-ins</text>
 <rect x="646.2" y="452.5" width="24.3" height="16" rx="4" fill="#E24B4A"/>
 <text x="658.4" y="464.5" font-size="11" font-weight="600" text-anchor="middle" fill="#ffffff">13</text>
-<text x="670.5" y="433.7" font-size="13" font-weight="600" text-anchor="end" fill="#F1EFE8">62%</text>
+<text x="670.5" y="433.7" font-size="13" font-weight="600" text-anchor="end" fill="#F1EFE8">75%</text>
 </g>
 </svg>
